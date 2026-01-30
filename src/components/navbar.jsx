@@ -18,7 +18,7 @@ const Navbar = ({ currentPage, setCurrentPage, username, onLogout }) => {
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-3">
             <ImageIcon className="w-8 h-8 text-blue-400" />
-            <span className="text-xl font-bold text-white">LightBoost AI</span>
+            <span className="text-xl font-bold text-white">LuminX</span>
           </div>
           
           <div className="hidden md:flex items-center gap-6">

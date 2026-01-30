@@ -20,7 +20,7 @@ const LoginPage = ({ onLogin, onSwitchToSignup }) => {
         <div className="text-center mb-8">
           <div className="flex items-center justify-center gap-3 mb-4">
             <ImageIcon className="w-12 h-12 text-blue-400" />
-            <h1 className="text-4xl font-bold text-white">LightBoost AI</h1>
+            <h1 className="text-4xl font-bold text-white">LuminX</h1>
           </div>
           <p className="text-slate-400">Advanced Low Light Image Enhancement Platform</p>
         </div>
